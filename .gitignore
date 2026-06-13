@@ -1,0 +1,38 @@
+# === Dependencies ===
+node_modules/
+
+# === AI Agent configs ===
+_agents/
+skills/
+.agent/
+.agents/
+.claude/
+.cursor/
+.gemini/
+.windsurf/
+.opencode/
+CLAUDE.md
+skills-lock.json
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Build ===
+dist/
+build/
+out/
+
+# === Env ===
+.env
+.env.*
+
+# === Logs ===
+*.log
